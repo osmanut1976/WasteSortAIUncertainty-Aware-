@@ -1,0 +1,8 @@
+tensorflow>=2.16
+keras>=3
+numpy
+scipy
+scikit-learn
+matplotlib
+Pillow
+ImageHash
