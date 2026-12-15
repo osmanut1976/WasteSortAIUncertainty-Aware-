@@ -2,10 +2,11 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 data/
-results*/
+/results_*/
 quick/
 *.tflite
 *.weights.h5
 *.keras
 .env
 kaggle.json
+!pibench/*_int8.tflite

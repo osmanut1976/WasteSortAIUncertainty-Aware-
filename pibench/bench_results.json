@@ -1,0 +1,16 @@
+{
+  "note": "Transcribed from the terminal output of bench_pi.py on 2026-11-18 (the server was cancelled before the file was downloaded).",
+  "device": {
+    "machine": "aarch64",
+    "os": "Raspberry Pi OS Bookworm (64-bit), Mythic Beasts Raspberry Pi Cloud",
+    "cores": 4,
+    "model": "Raspberry Pi 4 Model B Rev 1.1",
+    "max_freq_khz": "1500000",
+    "temp": "temp=54.5'C"
+  },
+  "results": [
+    {"model": "proposed_int8.tflite", "median_ms": 111.91, "p95_ms": 113.51, "xnnpack": true, "images_per_s": 8.9, "threads": 4},
+    {"model": "effnetv2b0_int8.tflite", "median_ms": 111.53, "p95_ms": 113.17, "xnnpack": true, "images_per_s": 9.0, "threads": 4},
+    {"model": "mobilenetv3s_int8.tflite", "median_ms": 15.14, "p95_ms": 15.17, "xnnpack": true, "images_per_s": 66.0, "threads": 4}
+  ]
+}
